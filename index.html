@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Emoji Site</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+}
+    h2{
+        color: white;
+    }
+
+.emoji{
+    font-size:120px;
+    animation: pop 1.2s infinite ease-in-out;
+}
+
+/* حركة الإيموجي */
+@keyframes pop{
+    0%   { transform: scale(1) rotate(0deg); }
+    25%  { transform: scale(1.2) rotate(5deg); }
+    50%  { transform: scale(1) rotate(0deg); }
+    75%  { transform: scale(1.2) rotate(-5deg); }
+    100% { transform: scale(1) rotate(0deg); }
+}
+</style>
+
+</head>
+
+<body>
+    <h2>**خد يا معلم حطه ف</h2>
+
+<div class="emoji">🖕</div>
+
+</body>
+</html>
